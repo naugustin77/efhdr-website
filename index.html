@@ -80,6 +80,9 @@ h2{font:750 34px/1.15 Inter,system-ui,sans-serif;color:#fff;letter-spacing:-.015
 .shot figcaption b{color:var(--text)}
 .wide{margin-top:24px}
 
+/* three pictures */
+.trio{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+
 /* features */
 .feat{margin-top:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 32px}
 .feat div{padding-left:26px;position:relative;font-size:16px}
@@ -102,7 +105,7 @@ footer .sp{margin-left:auto}
   .hero figure{justify-self:center}
   h1{font-size:40px}
   .dl,.steps,.docs{grid-template-columns:1fr}
-  .note,.pair,.feat{grid-template-columns:1fr}
+  .note,.pair,.feat,.trio{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   nav{display:none}
@@ -122,6 +125,7 @@ footer .sp{margin-left:auto}
     <nav>
       <a href="#download">Download</a>
       <a href="#how">How it works</a>
+      <a href="#more">Statistics &amp; Plan</a>
       <a href="#docs">Guide &amp; manual</a>
       <a href="https://github.com/naugustin77/EclipseForgeHDR">GitHub</a>
     </nav>
@@ -203,6 +207,22 @@ footer .sp{margin-left:auto}
   </div>
 </section>
 
+<section id="more">
+  <div class="wrap">
+    <div class="lab">Statistics and Plan</div>
+    <h2>Your eclipse in numbers, and the next one planned</h2>
+    <p class="sub">Statistics makes cards from your own run. Plan prepares a coming eclipse before the first frame.</p>
+    <div class="trio">
+      <figure class="shot"><img src="assets/statistics.jpg" width="1600" height="1693" alt="The Statistics tab with cards made from a run" loading="lazy">
+        <figcaption><b>Statistics:</b> the Moon crossing the Sun, the sky at totality with planets and stars, the prominences above the Sun's edge, the corona's shape among published values. Each card says whether its figures are measured, computed for your site or published.</figcaption></figure>
+      <figure class="shot"><img src="assets/plan-where.jpg" width="938" height="791" alt="The Plan tab: where to watch the eclipse" loading="lazy">
+        <figcaption><b>Plan · Where:</b> the path of the eclipse on a map; for 2 August 2027 the cloud of past years (ERA5, 2005–2025), temperature, humidity and wind. Odds, not a forecast; it works offline.</figcaption></figure>
+      <figure class="shot"><img src="assets/plan-camera.jpg" width="852" height="842" alt="The Plan tab: camera, lens and a proposed exposure bracket" loading="lazy">
+        <figcaption><b>Plan · Camera and exposure:</b> a bracket proposed for your place, camera and lens, and judged; then the frame on the sky, the eclipse on the clock and a day plan to print.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
     <div class="lab">What it does</div>
@@ -215,7 +235,9 @@ footer .sp{margin-left:auto}
       <div><b>Looks and live controls</b>, from clean steel blue to warm cinematic, with Moon glow and corona glow.</div>
       <div><b>Flats, darks and bias</b>, raw files, FITS and TIFF; a 32-bit linear export for your own finishing.</div>
       <div><b>Polar map and extras</b>: the corona unrolled by position angle, the Sky &amp; Sun overlay, a poster, a film and the corona as sound.</div>
-      <div><b>Private by design:</b> everything runs on your computer; the map and a height lookup are the only optional online services.</div>
+      <div><b>Statistics</b> from your own run: the Moon crossing the Sun, the sky at totality with planets and stars, comets found in the stack, the corona's shape and how radial it runs; also as a printable sheet.</div>
+      <div><b>Plan a coming eclipse</b> without any frames: the path, cloud statistics of past years for 2 August 2027, the horizon at your place, a bracket for your camera, the frame on the sky, the clock of totality and a day plan to print.</div>
+      <div><b>Private by design:</b> everything runs on your computer. Map tiles, a height lookup and terrain tiles for the horizon are the only optional online services; the cloud statistics come with the app.</div>
     </div>
   </div>
 </section>
@@ -226,9 +248,9 @@ footer .sp{margin-left:auto}
     <h2>Documentation and test data</h2>
     <div class="docs">
       <a class="card" href="https://github.com/naugustin77/EclipseForgeHDR/blob/main/docs/EclipseForgeHDR_Getting_Started.pdf">
-        <h3>Getting Started →</h3><p>PDF, 9 pages: a first run with screenshots, from download to export, and what to do when the picture looks wrong.</p></a>
+        <h3>Getting Started →</h3><p>PDF, 14 pages: a first run with screenshots, from download to export, what to do when the picture looks wrong, the Statistics tab and planning a coming eclipse.</p></a>
       <a class="card" href="https://github.com/naugustin77/EclipseForgeHDR/blob/main/docs/EclipseForgeHDR_Manual.pdf">
-        <h3>Manual →</h3><p>PDF, 30 pages: every tab and every setting, preparing your data, the layers, troubleshooting and a glossary.</p></a>
+        <h3>Manual →</h3><p>PDF, 43 pages: every tab and every setting, from the stack to Statistics and Plan, preparing your data, the layers, troubleshooting, a glossary and the references.</p></a>
       <a class="card" href="https://github.com/naugustin77/EclipseForgeHDR/releases/tag/sample-data-2026">
         <h3>Sample dataset →</h3><p>No eclipse frames of your own? A complete totality set (about 0.9 GB, FITS at half resolution) for a quick test. CC BY-NC 4.0.</p></a>
     </div>
